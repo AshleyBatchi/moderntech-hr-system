@@ -1,5 +1,35 @@
-# Vue 3 + Vite
+# ModernTech Solutions HR System
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+## Author
+Ashley Batchi
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Project Overview
+A Vue.js and Bootstrap Human Resources Management System created for ModernTech Solutions.
+
+The application allows HR staff to manage employees, calculate payroll, generate payslips, track attendance, process leave requests, and view HR reports.
+
+## Technologies Used
+- Vue 3
+- Vite
+- Bootstrap 5
+- JavaScript
+- HTML
+- CSS
+
+## Features
+- Employee Directory
+- Employee Search
+- Add Employees
+- Delete Employees
+- Payroll Calculator
+- Payslip Generator
+- Attendance Tracking
+- Leave Requests
+- HR Reports Dashboard
+- LocalStorage Persistence
+- Responsive Design
+
+## Installation
+```bash
+npm install
+npm run dev
